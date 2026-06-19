@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moving Forward: Out-Migration Guide for South African Refugees in the USA</title>
+  <meta name="description" content="A calm, supportive, practical guide to help South African and Afrikaner refugees already in the United States thoughtfully consider and prepare for a move to a new state or city.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // NEXUS color scheme - inspired by the provided logo (US + SA flags + metallic)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'navy': {
+              50: '#f0f4f8',
+              100: '#d9e2ec',
+              700: '#0A3161',   // US flag blue
+              800: '#072B4A',
+              900: '#051F35',
+            },
+            'nexus-red': '#B22234',     // Flag red
+            'nexus-gold': '#FFB81C',    // SA flag gold/yellow
+            'nexus-green': '#007749',   // SA flag green
+            'nexus-silver': '#A8B5C4',  // Metallic accent
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2310b981'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+    
+    :root {
+      --navy: #0A3161;
+      --red: #B22234;
+      --gold: #FFB81C;
+      --green: #007749;
+      --silver: #A8B5C4;
+    }
+    
+    body {
+      font-family: 'Inter', system_ui, sans-serif;
+    }
+    
+    .heading-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .section-anchor {
+      scroll-margin-top: 120px;
+    }
+
+    .stepper-circle {
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .gate-card {
+      transition: all 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+    }
+
+    .friendly-btn {
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    
+    .friendly-btn:active {
+      transform: translateY(1px);
+    }
+
+    .progress-bar {
+      transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .calm-card {
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .help-panel {
+      animation: fadeIn 0.2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .phase-header {
+      scroll-margin-top: 90px;
+    }
+
+    .large-tap {
+      min-height: 52px;
+    }
+
+    .summary-box {
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+    }
+
+    .nav-active {
+      background-color: #166534;
+      color: white;
+      box-shadow: 0 1px 2px rgb(0 0 0 / 0.1);
+    }
+
+    .stat-pill {
+      background: #f1f5f9;
+      font-size: 0.75rem;
+      padding-left: 0.625rem;
+      padding-right: 0.625rem;
+      padding-top: 0.125rem;
+      padding-bottom: 0.125rem;
+      border-radius: 9999px;
+    }
+
+    .warm-shadow {
+      box-shadow: 0 4px 6px -1px rgb(15 23 42 / 0.07), 0 2px 4px -2px rgb(15 23 42 / 0.07);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <!-- Sticky Header + Stepper -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-5xl mx-auto">
+      <div class="px-4 sm:px-6 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-x-3">
+          <img src="assets/images/nexus-logo.jpg" alt="NEXUS - We are the Nexus" class="h-11 w-auto drop-shadow-sm">
+          <div>
+            <div class="font-semibold text-lg tracking-tight">Moving Forward</div>
+            <div class="text-[10px] text-navy-700 -mt-0.5 font-medium tracking-[0.5px]">NEXUS OUT-MIGRATION GUIDE</div>
+          </div>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-x-2 text-sm">
+          <button onclick="document.getElementById('dashboard-section').scrollIntoView({ behavior: 'smooth', block: 'center' })" 
+                  class="px-3 py-1.5 rounded-xl text-navy-700 hover:bg-navy-50 font-medium flex items-center gap-x-1.5 text-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 01-2-2m0 0V5a2 2 0 012-2m-2 0v2" />
+            </svg>
+            <span>My Progress</span>
+          </button>
+        </div>
+        
+        <div class="flex items-center gap-x-2">
+          <button onclick="saveState(); showToast('Progress saved')" 
+                  class="px-3.5 py-1.5 text-sm rounded-2xl border border-slate-300 hover:bg-slate-100 flex items-center gap-x-1.5 font-medium">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4" />
+            </svg>
+            <span class="hidden sm:inline">Save</span>
+          </button>
+          <button onclick="resetAllProgress()" 
+                  class="px-3 py-1.5 text-xs rounded-2xl text-slate-500 hover:text-slate-700 hover:bg-slate-100">Reset</button>
+        </div>
+      </div>
+
+      <!-- Horizontal Stepper -->
+      <div class="px-4 sm:px-6 pb-4 pt-1 border-t border-slate-100 bg-white">
+        <div class="max-w-4xl mx-auto">
+          <div class="flex items-center justify-between gap-1 sm:gap-2" id="stepper">
+            <!-- Populated by JS -->
+          </div>
+          <div class="mt-1.5 flex items-center gap-2">
+            <div class="flex-1 h-1.5 bg-slate-200 rounded-full overflow-hidden">
+              <div id="overall-progress-bar" 
+                   class="h-1.5 bg-nexus-gold rounded-full progress-bar" 
+                   style="width: 0%"></div>
+            </div>
+            <div id="overall-progress-text" 
+                 class="tabular-nums text-xs font-semibold text-navy-800 w-9 text-right">0%</div>
+          </div>
+          <div class="text-center mt-1">
+            <span class="text-[10px] text-navy-700 font-medium">Your selections here update the top progress instantly</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="max-w-5xl mx-auto px-4 sm:px-6">
+    
+    <!-- HERO -->
+    <div class="pt-10 pb-8 md:pt-12 md:pb-10">
+      <div class="grid md:grid-cols-12 gap-8 md:gap-10 items-center">
+        <div class="md:col-span-7">
+          <div class="mb-3">
+            <img src="assets/images/nexus-logo.jpg" alt="NEXUS - We are the Nexus (US & South Africa)" class="h-14 w-auto">
+          </div>
+          <div class="inline-flex items-center rounded-3xl bg-navy-100 text-navy-800 px-3.5 py-1 text-xs font-semibold tracking-wider mb-4">FOR SOUTH AFRICAN FAMILIES IN THE USA</div>
+          
+          <h1 class="heading-serif text-4xl md:text-5xl leading-[1.05] font-bold tracking-tighter text-slate-900">
+            Moving Forward.<br>
+            A guide for your next step.
+          </h1>
+          <p class="mt-1 text-sm font-medium text-navy-700 tracking-wide">We are the Nexus</p>
+          
+          <p class="mt-4 text-xl text-slate-600 max-w-[46ch]">
+            A calm, practical companion for South African and Afrikaner refugees who are already in the United States and are considering a move to a new state or city.
+          </p>
+          
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <button onclick="document.getElementById('phase-1').scrollIntoView({behavior:'smooth', block:'start'})" 
+                    class="px-7 py-3.5 bg-navy-700 hover:bg-navy-800 active:bg-navy-900 transition text-white text-base font-semibold rounded-3xl shadow-sm flex items-center gap-2 large-tap">
+              Begin the guide
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              </svg>
+            </button>
+            <button onclick="document.getElementById('how-to-use').scrollIntoView({behavior:'smooth'})" 
+                    class="px-5 py-3.5 text-navy-700 hover:bg-navy-50 font-medium rounded-3xl border border-navy-200">
+              How to use this guide
+            </button>
+          </div>
+          
+          <div class="mt-5 text-xs text-slate-500 flex items-center gap-2">
+            <div class="w-2 h-2 rounded-full bg-nexus-gold animate-pulse"></div>
+            Your answers are saved automatically in your browser
+          </div>
+        </div>
+        
+        <!-- Hero Image -->
+        <div class="md:col-span-5">
+          <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 bg-white">
+            <img id="hero-image" 
+                 src="assets/images/1.jpg" 
+                 alt="White Afrikaner family standing together hopefully outside a modest welcoming American home on a sunny day" 
+                 class="w-full aspect-[16/13] md:aspect-auto object-cover">
+          </div>
+          <div class="text-[10px] text-center text-slate-400 mt-1.5">Warm, hopeful future — you are not alone</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LEGAL NOTE -->
+    <div class="mb-9">
+      <div class="bg-amber-50 border border-amber-200 rounded-3xl px-5 py-4 sm:px-6 sm:py-5 flex gap-4">
+        <div class="mt-0.5 shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4v1m0 4h.01M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 4.01V8" />
+          </svg>
+        </div>
+        <div class="text-sm leading-relaxed text-amber-950">
+          <span class="font-semibold">Important legal note:</span> 
+          You have full legal freedom to move anywhere in the United States at any time. 
+          There is no legal requirement to stay in the city or state where you were initially placed.
+        </div>
+      </div>
+    </div>
+
+    <!-- HOW TO USE -->
+    <div id="how-to-use" class="mb-10 scroll-mt-24">
+      <div class="text-navy-700 text-xs font-semibold tracking-[1px] mb-1.5">GETTING STARTED</div>
+      <h2 class="text-2xl font-semibold tracking-tight mb-3">How to use this guide</h2>
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-3xl border border-slate-200 p-4">
+          <div class="font-semibold mb-1.5">1. Answer honestly</div>
+          <div class="text-sm text-slate-600">Move through the four phases at your own pace. There are no wrong answers — only information that helps you make the best decision for your family.</div>
+        </div>
+        <div class="bg-white rounded-3xl border border-slate-200 p-4">
+          <div class="font-semibold mb-1.5">2. Use the guidance</div>
+          <div class="text-sm text-slate-600">When you answer “No” to any question, specific next steps appear right away. These are practical, respectful recommendations.</div>
+        </div>
+        <div class="bg-white rounded-3xl border border-slate-200 p-4">
+          <div class="font-semibold mb-1.5">3. Save &amp; return anytime</div>
+          <div class="text-sm text-slate-600">Everything is saved in your browser. Close the tab and come back later — your progress will be waiting exactly where you left it.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MY PROGRESS DASHBOARD (always visible summary) -->
+    <div id="dashboard-section" class="mb-9 scroll-mt-20">
+      <div class="flex items-center justify-between mb-2 px-1">
+        <div class="font-semibold tracking-tight text-lg">My Progress</div>
+        <button onclick="updateAllUI()" 
+                class="text-xs font-medium text-navy-700 hover:text-navy-800 flex items-center gap-1">Refresh view</button>
+      </div>
+      
+      <div class="bg-white border border-slate-200 rounded-3xl p-5 md:p-6 warm-shadow">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-x-5 gap-y-6">
+          
+          <!-- Phases -->
+          <div class="md:col-span-5">
+            <div class="uppercase text-[10px] tracking-widest text-slate-500 font-semibold mb-2.5">Phases</div>
+            <div id="dashboard-phases" class="space-y-2 text-sm"></div>
+          </div>
+          
+          <!-- Gates -->
+          <div class="md:col-span-4">
+            <div class="uppercase text-[10px] tracking-widest text-slate-500 font-semibold mb-2.5">Readiness Gates</div>
+            <div class="flex items-baseline gap-2">
+              <div id="gates-count" class="text-4xl font-semibold tabular-nums text-navy-800">0</div>
+              <div class="text-sm text-navy-700 font-medium">/ 6 complete</div>
+            </div>
+            <div class="mt-1.5 w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+              <div id="gates-bar" class="h-2 bg-nexus-gold rounded-full" style="width:0%"></div>
+            </div>
+            <div id="gates-status" class="mt-1 text-xs text-slate-500"></div>
+          </div>
+          
+          <!-- Checklist -->
+          <div class="md:col-span-3">
+            <div class="uppercase text-[10px] tracking-widest text-slate-500 font-semibold mb-2.5">Planning Checklist</div>
+            <div class="flex items-baseline gap-2">
+              <div id="checklist-count" class="text-4xl font-semibold tabular-nums text-navy-800">0</div>
+              <div class="text-sm text-navy-700 font-medium">/ 6 done</div>
+            </div>
+            <div class="mt-1.5 w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+              <div id="checklist-bar" class="h-2 bg-nexus-gold rounded-full" style="width:0%"></div>
+            </div>
+            <button onclick="document.getElementById('phase-3').scrollIntoView({behavior:'smooth'})" 
+                    class="mt-3 text-xs font-semibold text-navy-700 hover:text-navy-800 flex items-center">
+              Go to planning checklist →
+            </button>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- PHASE 1 -->
+    <div id="phase-1" class="phase-header scroll-mt-24 mb-12">
+      <div class="flex items-start gap-4 mb-4">
+        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-navy-700 text-white text-lg font-bold">1</div>
+        <div>
+          <div class="uppercase text-navy-700 tracking-[1px] text-xs font-semibold">Phase 1</div>
+          <h3 class="text-2xl font-semibold tracking-tight">Stabilize First</h3>
+          <p class="text-slate-600 mt-0.5">Make sure basic foundations are in place before seriously considering a move. <strong>Your answers here update the progress bar above.</strong></p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-3xl p-6 md:p-7">
+        <div class="mb-4 -mx-1 hidden md:block">
+          <img src="assets/images/2.jpg" alt="White Afrikaner couple thoughtfully planning at a kitchen table" class="rounded-2xl w-full max-h-[160px] object-cover opacity-95">
+        </div>
+        
+        <!-- Decision 1 -->
+        <div class="mb-6">
+          <div class="font-semibold leading-snug">Have you been in the United States for at least 3–6 weeks? Do you already have your Social Security Number, confirmed work authorization, and has your initial resettlement agency support begun?</div>
+          
+          <div class="flex flex-wrap gap-3 mt-4" id="d1-buttons">
+            <button onclick="answerPhase1('decision1', 'yes')" 
+                    id="d1-yes"
+                    class="friendly-btn px-6 py-3 bg-navy-700 text-white font-semibold rounded-3xl text-sm large-tap flex-1 sm:flex-none">Yes, foundations are in place</button>
+            
+            <button onclick="answerPhase1('decision1', 'no')" 
+                    id="d1-no"
+                    class="friendly-btn px-6 py-3 bg-white border border-slate-300 hover:bg-slate-50 font-semibold rounded-3xl text-sm large-tap flex-1 sm:flex-none">Not yet</button>
+          </div>
+          
+          <!-- Decision 1 No panel -->
+          <div id="d1-no-panel" class="hidden mt-4 p-5 bg-amber-50 border border-amber-200 rounded-3xl text-sm">
+            <div class="font-semibold mb-2 text-amber-900">Recommended next steps right now:</div>
+            <ul class="space-y-1.5 text-amber-950 list-disc pl-5">
+              <li>Focus on securing local employment using your current agency’s job placement services.</li>
+              <li>Complete any pending medical examinations or orientation sessions.</li>
+              <li>Begin building a small emergency savings fund.</li>
+              <li>Connect with local Afrikaner or South African community groups and churches for practical support.</li>
+              <li>Understand how much time remains on your Refugee Cash Assistance (RCA).</li>
+            </ul>
+            <button onclick="answerPhase1('decision1', 'working')" 
+                    class="mt-4 w-full sm:w-auto px-5 py-2.5 bg-white border border-amber-300 hover:bg-amber-100 text-amber-900 font-medium rounded-3xl text-sm">
+              I’m working on these foundations
+            </button>
+          </div>
+        </div>
+
+        <!-- Decision 2 -->
+        <div id="d2-container" class="pt-5 border-t border-slate-100 hidden">
+          <div class="font-semibold leading-snug">Is your current placement unsustainable for the long term? (Examples: very limited job opportunities matching your skills, unaffordable or poor-quality housing, family needs not being met, or ongoing high stress.)</div>
+          
+          <div class="flex flex-wrap gap-3 mt-4" id="d2-buttons">
+            <button onclick="answerPhase1('decision2', 'yes')" 
+                    id="d2-yes"
+                    class="friendly-btn px-6 py-3 bg-navy-700 text-white font-semibold rounded-3xl text-sm large-tap flex-1 sm:flex-none">Yes, it feels unsustainable</button>
+            <button onclick="answerPhase1('decision2', 'no')" 
+                    id="d2-no"
+                    class="friendly-btn px-6 py-3 bg-white border border-slate-300 hover:bg-slate-50 font-semibold rounded-3xl text-sm large-tap flex-1 sm:flex-none">No, we can stay longer</button>
+          </div>
+          
+          <div id="d2-no-panel" class="hidden mt-4 p-5 bg-green-50 border border-nexus-green rounded-3xl text-sm">
+            <div class="font-medium text-nexus-green-900">It’s wise to give your current placement more time.</div>
+            <p class="mt-1 text-navy-800">Many families find that initial challenges ease after the first 1–3 months as connections form and routines settle. You can always re-evaluate later. Your resettlement agency is still there to help.</p>
+            <div class="mt-3 text-xs text-navy-700">Consider marking this and revisiting in 1–3 months.</div>
+            <button onclick="markPhase1Working()" class="mt-3 px-4 py-2 text-xs font-medium bg-white border border-navy-200 rounded-3xl">Mark for re-evaluation later</button>
+          </div>
+        </div>
+
+        <div class="mt-5 flex items-center gap-3 text-xs" id="phase1-status">
+          <!-- JS populated -->
+        </div>
+      </div>
+    </div>
+
+    <!-- PHASE 2 -->
+    <div id="phase-2" class="phase-header scroll-mt-24 mb-12">
+      <div class="flex items-start gap-4 mb-4">
+        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-navy-700 text-white text-lg font-bold">2</div>
+        <div>
+          <div class="uppercase text-navy-700 tracking-[1px] text-xs font-semibold">Phase 2</div>
+          <h3 class="text-2xl font-semibold tracking-tight">Readiness Gates</h3>
+          <p class="text-slate-600 mt-0.5">Six important checks. <strong>Selecting Yes here directly moves your progress forward</strong> at the top. Answer honestly — support appears when needed.</p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-3xl p-5 md:p-6">
+        <div class="mb-4 -mx-1 hidden md:block">
+          <img src="assets/images/3.jpg" alt="White Afrikaner person doing careful research on a target city with laptop and notes" class="rounded-2xl w-full max-h-40 object-cover opacity-90">
+        </div>
+        <div id="gates-container" class="space-y-4">
+          <!-- Gates populated dynamically by JS -->
+        </div>
+        
+        <div class="mt-5 pt-4 border-t text-xs text-navy-700 flex items-center gap-2">
+          <span id="gates-summary-text">Answer all six questions to unlock your strongest next steps.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PHASE 3 -->
+    <div id="phase-3" class="phase-header scroll-mt-24 mb-12">
+      <div class="flex items-start gap-4 mb-4">
+        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-navy-700 text-white text-lg font-bold">3</div>
+        <div>
+          <div class="uppercase text-navy-700 tracking-[1px] text-xs font-semibold">Phase 3</div>
+          <h3 class="text-2xl font-semibold tracking-tight">Detailed Planning</h3>
+          <p class="text-slate-600 mt-0.5">A clear checklist. <strong>Checking items moves your top progress forward in real time.</strong> Best completed after most gates are passed.</p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-3xl p-6 md:p-7">
+        <div class="mb-3 px-1 py-1 text-xs font-medium bg-amber-100 text-amber-800 rounded-2xl w-fit px-3">Recommended after completing Phase 2 gates</div>
+        
+        <div id="phase3-checklist" class="space-y-2.5">
+          <!-- Populated by JS -->
+        </div>
+        
+        <div class="flex flex-wrap gap-2 mt-4">
+          <button onclick="checkAllChecklist(true)" class="text-xs px-4 py-2 rounded-3xl border border-slate-300 hover:bg-slate-100 font-medium">Check all</button>
+          <button onclick="checkAllChecklist(false)" class="text-xs px-4 py-2 rounded-3xl border border-slate-300 hover:bg-slate-100 font-medium">Uncheck all</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PHASE 4 -->
+    <div id="phase-4" class="phase-header scroll-mt-24 mb-12">
+      <div class="flex items-start gap-4 mb-4">
+        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-navy-700 text-white text-lg font-bold">4</div>
+        <div>
+          <div class="uppercase text-navy-700 tracking-[1px] text-xs font-semibold">Phase 4</div>
+          <h3 class="text-2xl font-semibold tracking-tight">Execute &amp; Settle</h3>
+          <p class="text-slate-600 mt-0.5">Practical guidance for the move and the important first months after.</p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-3xl p-6 md:p-7">
+        <div class="mb-5 -mx-1">
+          <img src="assets/images/7.jpg" alt="White Afrikaner family settling into a new modest American home with warm hopeful atmosphere" class="rounded-2xl w-full max-h-[220px] object-cover border border-slate-100">
+        </div>
+        <div class="prose prose-sm max-w-none text-[15px]">
+          <ul class="space-y-[9px] marker:text-navy-700">
+            <li>Use community and church networks for help during the actual move if possible.</li>
+            <li>Prioritize finding work and securing stable housing as quickly as possible after arrival.</li>
+            <li>Re-connect with local refugee support services or ORR-funded programs in your new city or state.</li>
+            <li>Stay flexible and patient during the first 4–6 weeks.</li>
+            <li>Focus on self-reliance, hard work, and gradually building American work experience, credit history, and local networks.</li>
+            <li>Plan to re-evaluate your situation after 3–6 months in the new location.</li>
+          </ul>
+        </div>
+
+        <div class="mt-6 pt-5 border-t border-slate-100">
+          <button onclick="generatePersonalizedSummary()"
+                  class="px-8 py-3.5 bg-navy-700 hover:bg-navy-800 text-white font-semibold text-base rounded-3xl large-tap">
+            Generate My Personalized Summary
+          </button>
+          <p class="text-xs text-slate-500 mt-2">This creates a summary based on all of your answers. You can print or copy it.</p>
+        </div>
+
+        <!-- Generated Summary Area -->
+        <div id="summary-area" class="hidden mt-6 border border-nexus-gold bg-amber-50 rounded-3xl p-5 md:p-6">
+          <div class="flex justify-between items-center mb-3">
+            <div class="font-semibold text-nexus-green-900">Your Personalized Readiness Summary</div>
+            <div class="flex gap-2">
+              <button onclick="copySummary()" class="text-xs px-3 py-1 bg-white border border-navy-200 text-navy-700 rounded-2xl">Copy</button>
+              <button onclick="printSummary()" class="text-xs px-3 py-1 bg-white border border-navy-200 text-navy-700 rounded-2xl">Print</button>
+            </div>
+          </div>
+          <div id="summary-content" class="prose prose-sm text-navy-900 leading-relaxed"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESOURCES -->
+    <div class="mb-10" id="resources">
+      <h3 class="font-semibold tracking-tight text-xl mb-3">Helpful Resources</h3>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="bg-white border rounded-3xl p-5 text-sm">
+          <div class="font-semibold">Talk to your resettlement agency first</div>
+          <p class="mt-1 text-slate-600">Your case manager can give you your records and advise on how remaining benefits (including RCA) can be coordinated when moving. This is the most important first call.</p>
+        </div>
+        <div class="bg-white border rounded-3xl p-5 text-sm">
+          <div class="font-semibold">Update your address with USCIS</div>
+          <p class="mt-1 text-slate-600">You must notify USCIS within 10 days of moving. Use the online tool: <a href="https://www.uscis.gov/addresschange" target="_blank" class="text-navy-700 underline">uscis.gov/addresschange</a> (recommended) or file Form AR-11.</p>
+        </div>
+        <div class="bg-white border rounded-3xl p-5 text-sm">
+          <div class="font-semibold">Office of Refugee Resettlement (ORR)</div>
+          <p class="mt-1 text-slate-600">Official resources and state contacts: <a href="https://www.acf.hhs.gov/orr" target="_blank" class="text-navy-700 underline">acf.hhs.gov/orr</a>. Find local providers through the state program directory.</p>
+        </div>
+        <div class="bg-white border rounded-3xl p-5 text-sm">
+          <div class="font-semibold">Community &amp; Churches</div>
+          <p class="mt-1 text-slate-600">Search Facebook for “South Africans in [City]”, “Afrikaners in America”, or “Suid-Afrikaanse [City]”. Many churches are welcoming — call ahead and ask for newcomer or refugee ministries.</p>
+        </div>
+        <div class="bg-white border rounded-3xl p-5 text-sm sm:col-span-2">
+          <div class="font-semibold">Practical help in a new city</div>
+          <div class="text-slate-600 mt-1">Dial <span class="font-semibold">211</span> or visit <a href="https://www.211.org" target="_blank" class="text-navy-700 underline">211.org</a> for local resources on housing, food, and support wherever you land.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="mb-10" id="faq">
+      <h3 class="font-semibold tracking-tight text-xl mb-3">Common Questions</h3>
+      <div class="space-y-2.5">
+        <details class="bg-white border border-slate-200 rounded-3xl px-5 py-3.5 group">
+          <summary class="font-medium cursor-pointer">Do I have the legal right to move to another state?</summary>
+          <div class="text-sm mt-2 text-slate-600">Yes. Refugees granted status in the United States have full freedom to live and work anywhere in the country. There is no requirement to remain in your initial placement location.</div>
+        </details>
+        <details class="bg-white border border-slate-200 rounded-3xl px-5 py-3.5 group">
+          <summary class="font-medium cursor-pointer">What happens to my Refugee Cash Assistance (RCA) and benefits if I move?</summary>
+          <div class="text-sm mt-2 text-slate-600">RCA is time-limited. Moving may affect continuity. Contact your current resettlement agency before you move — they can help coordinate with the new location. Always speak with them first to avoid gaps.</div>
+        </details>
+        <details class="bg-white border border-slate-200 rounded-3xl px-5 py-3.5 group">
+          <summary class="font-medium cursor-pointer">How long should I wait before considering a move?</summary>
+          <div class="text-sm mt-2 text-slate-600">Most families benefit from staying at least 3–6 weeks to receive their Social Security card, work authorization, and initial orientation. Use Phase 1 to help decide when you are truly ready.</div>
+        </details>
+        <details class="bg-white border border-slate-200 rounded-3xl px-5 py-3.5 group">
+          <summary class="font-medium cursor-pointer">What documents should I take with me?</summary>
+          <div class="text-sm mt-2 text-slate-600">I-94, refugee travel document or passport, any ORR or resettlement paperwork, Social Security card, work authorization, school and medical records, and address change confirmations.</div>
+        </details>
+        <details class="bg-white border border-slate-200 rounded-3xl px-5 py-3.5 group">
+          <summary class="font-medium cursor-pointer">How do I find other South African families in the new area?</summary>
+          <div class="text-sm mt-2 text-slate-600">Facebook groups such as “South Africans in the USA”, “South Africans in [City]”, and local church communities are the most active. Reach out politely and ask for practical advice.</div>
+        </details>
+        <details class="bg-white border border-slate-200 rounded-3xl px-5 py-3.5 group">
+          <summary class="font-medium cursor-pointer">What about my children’s schooling?</summary>
+          <div class="text-sm mt-2 text-slate-600">Research school calendars and enrollment requirements early. Many families time moves for the end of a term or over summer break to reduce disruption.</div>
+        </details>
+        <details class="bg-white border border-slate-200 rounded-3xl px-5 py-3.5 group">
+          <summary class="font-medium cursor-pointer">What if the new place doesn’t work out?</summary>
+          <div class="text-sm mt-2 text-slate-600">You can move again. Many families move more than once while building stability. The goal is a sustainable life — it’s okay to adjust.</div>
+        </details>
+      </div>
+    </div>
+
+    <!-- ENCOURAGEMENT -->
+    <div class="mb-10 bg-white border border-slate-200 rounded-3xl p-6">
+      <div class="font-semibold mb-3 tracking-tight">You are building something lasting</div>
+      <div class="grid sm:grid-cols-3 gap-5 text-sm text-slate-600">
+        <div>Starting over takes courage. Every small step you take — learning the systems, making a connection, saving a little — is an act of strength for your family’s future.</div>
+        <div>Community is powerful. Afrikaner and South African families across the United States are supporting one another through churches, Facebook groups, and quiet everyday kindness.</div>
+        <div>Self-reliance and hard work are your greatest assets. Combined with patience and wise planning, they open doors that last for generations.</div>
+      </div>
+    </div>
+
+    <!-- DISCLAIMER -->
+    <div class="text-[11px] leading-snug text-slate-500 border-t pt-5 pb-12">
+      <strong>Disclaimer:</strong> This guide is for informational and supportive purposes only. It does not constitute legal, immigration, financial, housing, or professional advice. Always consult your resettlement agency case manager, a qualified immigration attorney, or official government sources before making decisions about moving or benefits. Benefits programs and policies can change. Information is current as of the date of your visit.
+    </div>
+
+  </div>
+
+  <footer class="border-t bg-white py-4">
+    <div class="max-w-5xl mx-auto px-4 text-center text-xs text-slate-400">
+      NEXUS • Made with care for South African families starting over in the United States • Everything stays private in your browser
+    </div>
+  </footer>
+
+  <!-- Toast container -->
+  <div id="toast-container" class="fixed bottom-4 right-4 z-[100] flex flex-col gap-2"></div>
+
+  <script>
+    // Tailwind script configuration
+    function initTailwind() {
+      document.documentElement.style.setProperty('--accent', '#166534');
+    }
+
+    // State model
+    let state = {
+      phase1: {
+        decision1: null,   // 'yes' | 'no' | 'working'
+        decision2: null,
+        completed: false
+      },
+      gates: {
+        research: false,
+        financial: false,
+        job: false,
+        housing: false,
+        family: false,
+        network: false
+      },
+      checklist: {
+        contactAgency: false,
+        secureJobHousing: false,
+        budgetLogistics: false,
+        timing: false,
+        documents: false,
+        supportNewArea: false
+      },
+      lastUpdated: null,
+      version: 1
+    };
+
+    const STORAGE_KEY = 'outmigration_guide_v1';
+
+    // Simple cookie helpers for persistent progress (easy for users to come back)
+    function setCookie(name, value, days) {
+      let expires = "";
+      if (days) {
+        const date = new Date();
+        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+        expires = "; expires=" + date.toUTCString();
+      }
+      document.cookie = name + "=" + encodeURIComponent(value || "") + expires + "; path=/; SameSite=Lax";
+    }
+
+    function getCookie(name) {
+      const nameEQ = name + "=";
+      const ca = document.cookie.split(';');
+      for (let i = 0; i < ca.length; i++) {
+        let c = ca[i].trim();
+        if (c.indexOf(nameEQ) == 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+      }
+      return null;
+    }
+
+    function loadState() {
+      try {
+        // Prefer cookies for cross-session reliability when returning later
+        let saved = getCookie(STORAGE_KEY);
+        if (!saved) {
+          // Fallback to localStorage for existing users
+          saved = localStorage.getItem(STORAGE_KEY);
+        }
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed.version === 1) {
+            state = { ...state, ...parsed };
+          }
+        }
+      } catch (e) {
+        console.warn('Could not load saved progress');
+      }
+    }
+
+    function saveState() {
+      state.lastUpdated = new Date().toISOString();
+      const data = JSON.stringify(state);
+      try {
+        // Primary: cookies (simple, works when users return)
+        setCookie(STORAGE_KEY, data, 365);
+        // Also keep localStorage as backup
+        localStorage.setItem(STORAGE_KEY, data);
+      } catch (e) {
+        console.warn('Could not save progress');
+      }
+    }
+
+    function resetAllProgress() {
+      if (!confirm('Reset all your progress? This cannot be undone.')) return;
+      state = {
+        phase1: { decision1: null, decision2: null, completed: false },
+        gates: { research: false, financial: false, job: false, housing: false, family: false, network: false },
+        checklist: { contactAgency: false, secureJobHousing: false, budgetLogistics: false, timing: false, documents: false, supportNewArea: false },
+        lastUpdated: null,
+        version: 1
+      };
+      localStorage.removeItem(STORAGE_KEY);
+      // Clear cookie too
+      setCookie(STORAGE_KEY, '', -1);
+      updateAllUI();
+      showToast('Progress has been reset');
+    }
+
+    // Gate definitions with exact questions and help
+    const gatesData = [
+      {
+        id: 'research',
+        title: 'Target Area Research',
+        question: 'Have you done proper research on your target city or state? (Realistic job market for your skills, true cost of living, housing availability and deposit requirements, schools, and practical risks such as insurance costs or weather events.)',
+        noHelp: [
+          'Use official cost-of-living calculators and state labor market data.',
+          'Search recent rental listings on multiple sites for realistic deposit + first-month totals.',
+          'Reach out to people already living in the target area (Facebook groups, churches).',
+          'Check average insurance (auto/home) and natural disaster risk for that state.',
+          'Visit in person if possible, or do video calls with local contacts.'
+        ]
+      },
+      {
+        id: 'financial',
+        title: 'Financial Buffer',
+        question: 'Do you have a realistic financial buffer ready? This should cover moving costs + at least 2–3 months of living expenses + new housing deposits + a cushion in case there are gaps or delays with Refugee Cash Assistance after moving.',
+        noHelp: [
+          'Calculate a conservative budget for the target area (use 3 months expenses).',
+          'Talk to your current agency about any final payments or transition support.',
+          'Explore low-cost moving options (one-way truck rental, selling items you won’t need).',
+          'Ask trusted contacts in the target area about current prices and hidden costs.',
+          'Consider a small bridge loan from family or community only as last resort.'
+        ]
+      },
+      {
+        id: 'job',
+        title: 'Job or Income Security',
+        question: 'Do you already have a confirmed job offer or very strong income prospects in the target area?',
+        noHelp: [
+          'Apply aggressively now while still in current location (remote interviews easier).',
+          'Use your current resettlement employment specialist for resume help and leads.',
+          'Target industries that commonly hire new arrivals and value reliability.',
+          'Reach out directly to companies in the target city via LinkedIn or their career pages.',
+          'Line up at least 2–3 strong prospects before finalizing the move date.'
+        ]
+      },
+      {
+        id: 'housing',
+        title: 'Housing Plan',
+        question: 'Do you have a realistic housing plan in the target area? (Affordable options identified or a clear short-term plan with deposits covered.)',
+        noHelp: [
+          'Identify 3–5 specific apartment complexes or landlords with current availability.',
+          'Confirm exact move-in costs in writing.',
+          'Ask about any refugee- or newcomer-friendly landlords or short-term housing programs.',
+          'Consider 3–6 months with family/friends or church members as a bridge if needed.',
+          'Never move without confirmed housing or a solid 30-day plan.'
+        ]
+      },
+      {
+        id: 'family',
+        title: 'Family & Personal Readiness',
+        question: 'Is your family emotionally and practically ready for another move? (School timing for children, health considerations, and overall family agreement.)',
+        noHelp: [
+          'Have an honest family conversation — everyone should feel heard.',
+          'Research exact school calendar and enrollment process for the target district.',
+          'Speak with doctors or counselors about any ongoing health or emotional needs.',
+          'Make a simple pros/cons list together as a family.',
+          'Give children a voice and a simple plan for saying goodbye to current friends/teachers.'
+        ]
+      },
+      {
+        id: 'network',
+        title: 'Support Network in Target Area',
+        question: 'Do you already have any connections or support network in the target area? (Afrikaner or South African community groups, churches, friends, or contacts who can help with housing or jobs.)',
+        noHelp: [
+          'Join Facebook groups “South Africans in [City/State]” and “Afrikaners in America” today.',
+          'Contact churches in the target area (search “Reformed Church”, “Christian Reformed”, or “Afrikaans” + city name).',
+          'Reach out to your current agency — they often have contacts in other offices.',
+          'Post a respectful introduction message asking for practical advice from locals.',
+          'Prioritize making 2–3 real human connections before you travel.'
+        ]
+      }
+    ];
+
+    // Checklist labels mapped to state keys (order matches spec)
+    const checklistItems = [
+      { key: 'contactAgency', label: 'Contact your current resettlement agency and ask for your case records and guidance on coordinating any remaining benefits when moving.' },
+      { key: 'secureJobHousing', label: 'Secure confirmed employment and stable housing (or a solid short-term plan) in the target area.' },
+      { key: 'budgetLogistics', label: 'Create a realistic moving budget and logistics plan (transport method, what to bring, timeline, and costs).' },
+      { key: 'timing', label: 'Choose the best possible timing for the move (ideally avoiding major disruption to children’s schooling).' },
+      { key: 'documents', label: 'Gather and organize important documents (I-94, refugee documents, address change notifications).' },
+      { key: 'supportNewArea', label: 'Line up initial support and contacts in the new location before you travel.' }
+    ];
+
+    // Compute overall progress (0-100)
+    function computeProgress() {
+      let score = 0;
+      let max = 100;
+
+      // Phase 1 contributes 25
+      if (state.phase1.decision1 === 'yes' && state.phase1.decision2 === 'yes') score += 25;
+      else if (state.phase1.decision1) score += 12;
+
+      // Phase 2 gates (6 gates) = 40 points
+      const gateCount = Object.values(state.gates).filter(Boolean).length;
+      score += Math.round((gateCount / 6) * 40);
+
+      // Phase 3 checklist (6 items) = 25 points
+      const checkCount = Object.values(state.checklist).filter(Boolean).length;
+      score += Math.round((checkCount / 6) * 25);
+
+      // Phase 4 "complete" feeling = 10
+      if (gateCount === 6 && checkCount >= 3) score += 10;
+
+      return Math.min(100, Math.max(0, Math.round(score)));
+    }
+
+    function getGateCount() {
+      return Object.values(state.gates).filter(Boolean).length;
+    }
+
+    function getChecklistCount() {
+      return Object.values(state.checklist).filter(Boolean).length;
+    }
+
+    // Fast live update for the top header progress (stepper + bar)
+    // This makes it very clear that each selection directly moves progress forward.
+    function updateTopProgress() {
+      // Update the progress bar immediately
+      const pct = computeProgress();
+      const bar = document.getElementById('overall-progress-bar');
+      const txt = document.getElementById('overall-progress-text');
+      if (bar) bar.style.width = pct + '%';
+      if (txt) txt.textContent = pct + '%';
+
+      // Re-render just the stepper (lightweight visual feedback at top)
+      const container = document.getElementById('stepper');
+      if (!container) return;
+
+      const phases = [
+        { num: 1, label: 'Stabilize', id: 'phase-1' },
+        { num: 2, label: 'Readiness', id: 'phase-2' },
+        { num: 3, label: 'Planning', id: 'phase-3' },
+        { num: 4, label: 'Execute', id: 'phase-4' }
+      ];
+
+      const gatePct = getGateCount() / 6;
+      const checkPct = getChecklistCount() / 6;
+
+      let html = '';
+      phases.forEach((p, idx) => {
+        let status = 'pending';
+        if (p.num === 1) {
+          status = (state.phase1.decision1 && state.phase1.decision2) ? 'complete' : (state.phase1.decision1 ? 'current' : 'pending');
+        } else if (p.num === 2) {
+          status = gatePct === 1 ? 'complete' : (gatePct > 0 ? 'current' : 'pending');
+        } else if (p.num === 3) {
+          status = checkPct === 1 ? 'complete' : (checkPct > 0 ? 'current' : 'pending');
+        } else {
+          status = (gatePct > 0.6 && checkPct > 0.3) ? 'current' : 'pending';
+        }
+
+        const isActive = status === 'complete' || status === 'current';
+
+        html += `
+          <button onclick="document.getElementById('${p.id}').scrollIntoView({behavior:'smooth', block:'start'})"
+                  class="flex flex-col items-center flex-1 min-w-0 group">
+            <div class="flex items-center w-full">
+              ${idx > 0 ? `<div class="flex-1 h-[2px] ${status === 'complete' ? 'bg-navy-700' : 'bg-slate-200'} mx-1"></div>` : ''}
+              <div class="stepper-circle w-7 h-7 md:w-8 md:h-8 rounded-full flex items-center justify-center text-xs font-bold border-2 
+                ${status === 'complete' ? 'bg-navy-700 text-white border-navy-700' : 
+                  status === 'current' ? 'bg-navy-100 text-navy-800 border-navy-700' : 
+                  'bg-white text-slate-400 border-slate-300'}">
+                ${p.num}
+              </div>
+              ${idx < phases.length - 1 ? `<div class="flex-1 h-[2px] ${status === 'complete' ? 'bg-navy-700' : 'bg-slate-200'} mx-1"></div>` : ''}
+            </div>
+            <div class="text-[10px] mt-1 font-medium tracking-tight text-center ${isActive ? 'text-navy-800' : 'text-slate-400'}">${p.label}</div>
+          </button>
+        `;
+      });
+      container.innerHTML = html;
+    }
+
+    // Update stepper (uses the fast live version so top progress reacts instantly to selections)
+    function renderStepper() {
+      updateTopProgress();
+    }
+
+    function updateProgressBar() {
+      // Use the fast top progress updater for consistency
+      updateTopProgress();
+    }
+
+    // Dashboard
+    function renderDashboard() {
+      // Phases summary
+      const phasesEl = document.getElementById('dashboard-phases');
+      if (!phasesEl) return;
+      
+      const p1Done = state.phase1.decision1 === 'yes' && state.phase1.decision2 === 'yes';
+      const p1Partial = state.phase1.decision1;
+      const gateCount = getGateCount();
+      const checkCount = getChecklistCount();
+      
+      let html = `
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-2 h-2 rounded-full ${p1Done ? 'bg-navy-700' : p1Partial ? 'bg-amber-500' : 'bg-slate-300'}"></span>
+          <span class="font-medium">Phase 1: Stabilize</span>
+          <span class="text-xs ml-auto ${p1Done ? 'text-navy-700' : 'text-slate-400'}">${p1Done ? 'Ready' : p1Partial ? 'In progress' : 'Not started'}</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-2 h-2 rounded-full ${gateCount === 6 ? 'bg-navy-700' : gateCount > 0 ? 'bg-amber-500' : 'bg-slate-300'}"></span>
+          <span class="font-medium">Phase 2: Readiness Gates</span>
+          <span class="text-xs ml-auto tabular-nums ${gateCount === 6 ? 'text-navy-700' : 'text-slate-400'}">${gateCount}/6</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-2 h-2 rounded-full ${checkCount === 6 ? 'bg-navy-700' : checkCount > 0 ? 'bg-amber-500' : 'bg-slate-300'}"></span>
+          <span class="font-medium">Phase 3: Planning</span>
+          <span class="text-xs ml-auto tabular-nums ${checkCount === 6 ? 'text-navy-700' : 'text-slate-400'}">${checkCount}/6</span>
+        </div>
+      `;
+      phasesEl.innerHTML = html;
+
+      // Gates
+      document.getElementById('gates-count').textContent = gateCount;
+      document.getElementById('gates-bar').style.width = (gateCount / 6 * 100) + '%';
+      document.getElementById('gates-status').innerHTML = gateCount === 6 ? 
+        `<span class="text-navy-700 font-medium">All gates passed — excellent work</span>` : 
+        `${6 - gateCount} remaining`;
+
+      // Checklist
+      document.getElementById('checklist-count').textContent = checkCount;
+      document.getElementById('checklist-bar').style.width = (checkCount / 6 * 100) + '%';
+    }
+
+    // Phase 1 logic
+    function answerPhase1(decision, value) {
+      state.phase1[decision] = value;
+      
+      if (decision === 'decision1') {
+        const noPanel = document.getElementById('d1-no-panel');
+        const d2 = document.getElementById('d2-container');
+        
+        if (value === 'yes') {
+          noPanel.classList.add('hidden');
+          d2.classList.remove('hidden');
+        } else if (value === 'no' || value === 'working') {
+          noPanel.classList.remove('hidden');
+          d2.classList.remove('hidden');
+        }
+      }
+      
+      if (decision === 'decision2') {
+        const noPanel = document.getElementById('d2-no-panel');
+        noPanel.classList.toggle('hidden', value !== 'no');
+      }
+      
+      if (state.phase1.decision1 && state.phase1.decision2) {
+        state.phase1.completed = true;
+      }
+      
+      saveState();
+      // Immediate top progress feedback so user sees their choice move the bar
+      updateTopProgress();
+      updateAllUI();
+      
+      // Gentle auto advance hint
+      if (decision === 'decision2' && value === 'yes') {
+        setTimeout(() => {
+          const p2 = document.getElementById('phase-2');
+          if (p2) p2.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 650);
+      }
+    }
+
+    function markPhase1Working() {
+      state.phase1.decision2 = 'no';
+      state.phase1.completed = false;
+      saveState();
+      updateTopProgress(); // live update at top
+      updateAllUI();
+      showToast('Marked for later re-evaluation');
+    }
+
+    function updatePhase1UI() {
+      // Decision 1
+      const d1Yes = document.getElementById('d1-yes');
+      const d1No = document.getElementById('d1-no');
+      const d1NoPanel = document.getElementById('d1-no-panel');
+      const d2Container = document.getElementById('d2-container');
+      
+      if (d1Yes && d1No) {
+        d1Yes.classList.toggle('ring-2', state.phase1.decision1 === 'yes');
+        d1Yes.classList.toggle('ring-offset-2', state.phase1.decision1 === 'yes');
+        d1No.classList.toggle('ring-2', state.phase1.decision1 === 'no' || state.phase1.decision1 === 'working');
+        d1No.classList.toggle('ring-offset-2', state.phase1.decision1 === 'no' || state.phase1.decision1 === 'working');
+      }
+      
+      if (d1NoPanel) {
+        d1NoPanel.classList.toggle('hidden', !(state.phase1.decision1 === 'no' || state.phase1.decision1 === 'working'));
+      }
+      if (d2Container) {
+        d2Container.classList.toggle('hidden', !state.phase1.decision1);
+      }
+      
+      // Decision 2
+      const d2Yes = document.getElementById('d2-yes');
+      const d2No = document.getElementById('d2-no');
+      const d2NoPanel = document.getElementById('d2-no-panel');
+      
+      if (d2Yes && d2No) {
+        d2Yes.classList.toggle('ring-2', state.phase1.decision2 === 'yes');
+        d2Yes.classList.toggle('ring-offset-2', state.phase1.decision2 === 'yes');
+        d2No.classList.toggle('ring-2', state.phase1.decision2 === 'no');
+        d2No.classList.toggle('ring-offset-2', state.phase1.decision2 === 'no');
+      }
+      if (d2NoPanel) {
+        d2NoPanel.classList.toggle('hidden', state.phase1.decision2 !== 'no');
+      }
+      
+      // Status line
+      const status = document.getElementById('phase1-status');
+      if (status) {
+        if (state.phase1.decision1 === 'yes' && state.phase1.decision2 === 'yes') {
+          status.innerHTML = `<span class="inline-flex items-center px-3 py-1 bg-navy-100 text-navy-800 rounded-3xl text-xs font-semibold">Phase 1 complete — foundations strong</span>`;
+        } else if (state.phase1.decision1) {
+          status.innerHTML = `<span class="inline-flex items-center px-3 py-1 bg-amber-100 text-amber-800 rounded-3xl text-xs font-semibold">Working on foundations</span>`;
+        } else {
+          status.innerHTML = `<span class="text-xs text-slate-400">Answer the questions above to continue</span>`;
+        }
+      }
+    }
+
+    // Render gates
+    function renderGates() {
+      const container = document.getElementById('gates-container');
+      if (!container) return;
+      container.innerHTML = '';
+      
+      gatesData.forEach(gate => {
+        const isYes = state.gates[gate.id];
+        
+        const div = document.createElement('div');
+        div.className = `gate-card border rounded-3xl p-4 ${isYes ? 'border-nexus-green bg-green-50' : 'border-slate-200'}`;
+        
+        let helpHTML = '';
+        if (!isYes) {
+          helpHTML = `<div id="help-${gate.id}" class="hidden mt-4 p-4 bg-white border border-slate-200 rounded-2xl text-sm">
+            <div class="font-semibold mb-1.5">Helpful next steps:</div>
+            <ul class="list-disc pl-5 text-slate-700 space-y-px">
+              ${gate.noHelp.map(item => `<li>${item}</li>`).join('')}
+            </ul>
+          </div>`;
+        }
+        
+        div.innerHTML = `
+          <div class="flex justify-between items-start gap-3">
+            <div class="font-semibold">${gate.title}</div>
+            ${isYes ? `<span class="inline-flex items-center text-nexus-green text-xs font-semibold bg-white px-2.5 h-6 rounded-2xl border border-nexus-green">Complete</span>` : ''}
+          </div>
+          <div class="mt-1 text-[14.5px] leading-snug text-slate-700">${gate.question}</div>
+          
+          <div class="mt-4 flex gap-3">
+            <button data-gate="${gate.id}" data-answer="yes"
+                    class="flex-1 sm:flex-none px-5 py-2.5 rounded-3xl text-sm font-semibold transition border ${isYes ? 'bg-navy-700 text-white border-navy-700 shadow-sm' : 'bg-white text-navy-700 border-2 border-navy-300 hover:bg-navy-50'}">
+              Yes
+            </button>
+            <button data-gate="${gate.id}" data-answer="no"
+                    class="flex-1 sm:flex-none px-5 py-2.5 rounded-3xl text-sm font-semibold transition border ${!isYes ? 'bg-white text-slate-700 border-slate-300 hover:bg-slate-50' : 'bg-slate-100 text-slate-600 border-slate-300'}">
+              No
+            </button>
+          </div>
+          ${helpHTML}
+        `;
+        
+        // Attach listeners
+        const yesBtn = div.querySelector('[data-answer="yes"]');
+        const noBtn = div.querySelector('[data-answer="no"]');
+        
+        yesBtn.addEventListener('click', () => setGateAnswer(gate.id, true, div));
+        noBtn.addEventListener('click', () => setGateAnswer(gate.id, false, div));
+        
+        container.appendChild(div);
+        
+        // Do NOT auto-expand help panels on load.
+        // Only expand when the user actively clicks "No" (handled in setGateAnswer).
+      });
+    }
+
+    function setGateAnswer(gateId, isYes, gateElement) {
+      state.gates[gateId] = isYes;
+      saveState();
+      
+      // Update the top progress bar + stepper *immediately* 
+      // This makes it very clear: your Yes/No directly moves progress forward.
+      updateTopProgress();
+      
+      // Then refresh the gate cards and rest of UI
+      renderGates();
+      updateAllUI();
+      
+      // Only expand help when user actively chooses "No"
+      if (!isYes) {
+        setTimeout(() => {
+          const help = document.getElementById('help-' + gateId);
+          if (help) {
+            help.classList.remove('hidden');
+            help.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        }, 80);
+      } else {
+        // If they chose Yes, make sure help is collapsed
+        const help = document.getElementById('help-' + gateId);
+        if (help) help.classList.add('hidden');
+      }
+    }
+
+    // Checklist
+    function renderChecklist() {
+      const container = document.getElementById('phase3-checklist');
+      if (!container) return;
+      container.innerHTML = '';
+      
+      checklistItems.forEach(item => {
+        const checked = !!state.checklist[item.key];
+        
+        const row = document.createElement('label');
+        row.className = `flex gap-3 items-start cursor-pointer rounded-2xl border ${checked ? 'border-nexus-gold bg-amber-50' : 'border-slate-200'} px-4 py-3`;
+        
+        row.innerHTML = `
+          <input type="checkbox" class="mt-1 accent-navy-700 w-4 h-4" ${checked ? 'checked' : ''}>
+          <span class="text-sm leading-tight select-none">${item.label}</span>
+        `;
+        
+        const checkbox = row.querySelector('input');
+        checkbox.addEventListener('change', () => {
+          state.checklist[item.key] = checkbox.checked;
+          saveState();
+          // Live top progress so checking items clearly advances the flow
+          updateTopProgress();
+          updateAllUI();
+        });
+        
+        container.appendChild(row);
+      });
+    }
+
+    function checkAllChecklist(checked) {
+      checklistItems.forEach(item => {
+        state.checklist[item.key] = checked;
+      });
+      saveState();
+      updateTopProgress(); // immediate feedback on top progress
+      renderChecklist();
+      updateAllUI();
+    }
+
+    // Update entire UI
+    function updateAllUI() {
+      // Top progress (stepper + bar) updates live and immediately on every selection
+      updateTopProgress();
+      renderDashboard();
+      updatePhase1UI();
+      renderGates();           // re-renders with latest state
+      renderChecklist();
+      
+      // Update gate summary
+      const gateSummary = document.getElementById('gates-summary-text');
+      if (gateSummary) {
+        const c = getGateCount();
+        if (c === 6) {
+          gateSummary.innerHTML = `<span class="font-semibold text-navy-700">All gates passed — you are building a strong plan.</span>`;
+        } else {
+          gateSummary.textContent = `${c} of 6 gates passed.`;
+        }
+      }
+    }
+
+    // Generate personalized summary
+    function generatePersonalizedSummary() {
+      const area = document.getElementById('summary-area');
+      const content = document.getElementById('summary-content');
+      if (!area || !content) return;
+      
+      const gateCount = getGateCount();
+      const checkCount = getChecklistCount();
+      const p1Strong = state.phase1.decision1 === 'yes' && state.phase1.decision2 === 'yes';
+      
+      let readiness = 'You have begun important work.';
+      if (gateCount === 6 && checkCount >= 5 && p1Strong) readiness = 'You are well prepared to move forward with confidence.';
+      else if (gateCount >= 4) readiness = 'You are building real momentum and have a clear path ahead.';
+      else if (gateCount >= 2) readiness = 'You are making thoughtful progress.';
+      
+      let strengths = [];
+      let gaps = [];
+      
+      if (state.gates.research) strengths.push('Strong research on your target area');
+      else gaps.push('Complete more research on job markets, cost of living, and housing in the target area');
+      
+      if (state.gates.financial) strengths.push('Realistic financial buffer identified');
+      else gaps.push('Build a stronger financial cushion (moving + 2–3 months expenses + deposits)');
+      
+      if (state.gates.job) strengths.push('Job or income security in place');
+      else gaps.push('Line up confirmed employment or very strong prospects before finalizing the move');
+      
+      if (state.gates.housing) strengths.push('Housing plan identified');
+      else gaps.push('Secure concrete housing (or a strong short-term bridge) with deposits covered');
+      
+      if (state.gates.family) strengths.push('Family emotionally and practically ready');
+      else gaps.push('Have deeper conversations as a family and align on school timing');
+      
+      if (state.gates.network) strengths.push('Support network developing in the target area');
+      else gaps.push('Make 2–3 real connections (church or South African community) before you travel');
+      
+      if (checkCount >= 4) strengths.push('Solid planning checklist progress');
+      
+      let html = `
+        <p class="font-medium text-base">${readiness}</p>
+        <p class="mt-3 text-sm">You answered with honesty and care. That matters.</p>
+      `;
+      
+      if (strengths.length) {
+        html += `<div class="mt-4"><div class="uppercase text-[10px] font-semibold tracking-wider text-navy-800">Strengths you’ve built</div><ul class="mt-1 text-sm list-disc pl-5">`;
+        strengths.forEach(s => html += `<li>${s}</li>`);
+        html += `</ul></div>`;
+      }
+      
+      if (gaps.length) {
+        html += `<div class="mt-4"><div class="uppercase text-[10px] font-semibold tracking-wider text-amber-800">Areas worth strengthening before you go</div><ul class="mt-1 text-sm list-disc pl-5 text-amber-950">`;
+        gaps.forEach(g => html += `<li>${g}</li>`);
+        html += `</ul></div>`;
+      }
+      
+      html += `
+        <div class="mt-5 pt-4 border-t border-navy-200 text-sm">
+          <strong>Remember:</strong> You have full legal freedom to move anywhere in the United States at any time. 
+          The goal is a stable, sustainable life for your family. Many families have walked this path successfully. 
+          Move when you are ready — and know that you are not alone.
+        </div>
+        <div class="mt-3 text-xs text-navy-800">You can return to this page anytime. Your answers are saved.</div>
+      `;
+      
+      content.innerHTML = html;
+      area.classList.remove('hidden');
+      
+      // scroll to it
+      setTimeout(() => area.scrollIntoView({ behavior: 'smooth', block: 'center' }), 30);
+      
+      saveState();
+    }
+
+    function copySummary() {
+      const content = document.getElementById('summary-content');
+      if (!content) return;
+      const text = content.innerText.trim();
+      navigator.clipboard.writeText(text).then(() => {
+        showToast('Summary copied to clipboard');
+      }).catch(() => {
+        // fallback
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('Summary copied');
+      });
+    }
+
+    function printSummary() {
+      const area = document.getElementById('summary-area');
+      if (!area) return;
+      const original = document.body.innerHTML;
+      const printContent = area.outerHTML;
+      
+      document.body.innerHTML = `
+        <div style="max-width: 700px; margin: 40px auto; font-family: system-ui, sans-serif; padding: 0 20px;">
+          <h1 style="font-size: 22px; margin-bottom: 4px;">Moving Forward — Personalized Summary</h1>
+          <div style="color:#555; font-size:13px; margin-bottom:20px;">Out-Migration Guide for South African Refugees in the USA</div>
+          ${printContent}
+          <div style="margin-top:40px; font-size:10px; color:#777;">Printed from your private browser data • ${new Date().toLocaleDateString()}</div>
+        </div>
+      `;
+      window.print();
+      document.body.innerHTML = original;
+      // Re-init after print
+      setTimeout(() => {
+        window.location.reload();
+      }, 600);
+    }
+
+    // Simple toast
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = `px-4 py-2.5 bg-slate-800 text-white text-sm rounded-3xl shadow-xl flex items-center`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.transition = 'opacity 200ms';
+        toast.style.opacity = '0';
+        setTimeout(() => toast.remove(), 180);
+      }, 2100);
+    }
+
+    // Initialize everything
+    function init() {
+      initTailwind();
+      loadState();
+      
+      // Initial UI
+      updateAllUI();
+      
+      // Re-apply phase 1 panels in case state restored
+      const d1 = state.phase1.decision1;
+      if (d1) {
+        const noPanel = document.getElementById('d1-no-panel');
+        const d2 = document.getElementById('d2-container');
+        if (noPanel) noPanel.classList.toggle('hidden', !(d1 === 'no' || d1 === 'working'));
+        if (d2) d2.classList.remove('hidden');
+      }
+      
+      // Keyboard accessibility: allow Enter on some buttons (already native)
+      // Add small last-saved indicator
+      const header = document.querySelector('header');
+      if (header && state.lastUpdated) {
+        const small = document.createElement('div');
+        small.className = 'hidden md:block absolute right-6 top-[13px] text-[10px] text-slate-400';
+        small.textContent = 'Progress saved';
+        header.appendChild(small);
+      }
+      
+      // Make hero image nicer if we later swap src
+      // For now leave placeholder; images will be handled in implementation
+      
+      // Final: ensure smooth experience
+      console.log('%c[OutMigration] Guide ready — progress restored from localStorage if present.', 'color:#166534');
+    }
+
+    // Boot
+    window.addEventListener('DOMContentLoaded', init);
+    
+    // Bonus: allow pressing "s" to save
+    document.addEventListener('keydown', function(e) {
+      if (e.key.toLowerCase() === 's' && document.activeElement.tagName === 'BODY') {
+        e.preventDefault();
+        saveState();
+        showToast('Progress saved');
+      }
+    });
+  </script>
+</body>
+</html>
